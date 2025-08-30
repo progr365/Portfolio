@@ -1,0 +1,110 @@
+/* تنسيق أساسي */
+.more-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.8;
+  color: #333;
+  animation: fadeIn 1s ease;
+}
+
+/* العنوان الرئيسي */
+.more-page h1 {
+  font-size: 36px;
+  text-align: center;
+  color: #0066cc;
+  margin-bottom: 20px;
+}
+
+/* الفقرة التعريفية */
+.more-page .intro {
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* الأقسام */
+.more-page section {
+  margin-bottom: 40px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-left: 5px solid #0066cc;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.more-page section:hover {
+  background: #f0f8ff;
+}
+
+/* العناوين */
+.more-page h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* القوائم */
+.more-page ul {
+  list-style: disc inside;
+  padding-left: 10px;
+}
+
+.more-page ul li {
+  margin: 10px 0;
+  color: #444;
+}
+
+.more-page strong {
+  color: #000;
+}
+
+/* الفقرات */
+.more-page p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* زر العودة */
+.back-btn {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.back-btn a {
+  display: inline-block;
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #0066cc, #004c99);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.back-btn a:hover {
+  background: linear-gradient(135deg, #004c99, #003366);
+  transform: translateY(-2px);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 1s ease;
+}

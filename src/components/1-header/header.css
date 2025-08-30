@@ -1,0 +1,139 @@
+header.flex {
+    justify-content: space-between;
+    padding: 0 2.4rem;
+    margin-top: 1.2rem;
+}
+header ul.flex {
+ gap:16px;
+}
+ header.flex nav {
+    background-color: var(--bgHeader);
+    padding: 0.77rem 1.6rem;
+    border-radius: 55px;
+    box-shadow: 1px 10px 40px rgba(35, 33, 33, 0.292);
+}
+
+header ul li a {
+    color: var(--title);
+    opacity: 0.9;
+    font-size: 0.88rem;
+    font-weight: 500;
+
+}
+header ul li a:hover {
+    color: var(--hover);
+    opacity: 1;
+    font-size: 0.9rem;
+}
+header button {
+    font-size: 1.2rem;
+
+}
+.menu {
+    display: none;
+}
+
+header .fixed {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background-color: rgba(40, 40, 48, 0.90);
+    z-index: 10;
+    backdrop-filter: blur(5px);
+}
+@media (max-width:700px) {
+    header.flex nav {
+        display: none !important;
+    }
+    header button.menu {
+        display: block;
+        cursor: pointer;
+    }
+}
+header .icon-menu, header .mode {
+  background-color: var(--bgHeader);
+  height: 2.4rem;
+  width: 2.4rem;
+  justify-content: center;
+  text-align: center;
+  border-radius:50% ;
+  color: var(--subtitle);
+  border: 1px solid rgba(244, 165, 96, 0.249);
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+header .icon-menu:hover, header .mode:hover {
+ color: var(--title);
+   border: 1px solid rgb(244, 165, 96);
+}
+
+header .icon-cross {
+  font-size: 1.3rem;
+  color: var(--subtitle);
+    transition: 0.4s;
+}
+header .icon-cross:hover {
+  font-size: 1.6rem;
+  color: crimson;
+      rotate: 180deg;
+}
+@keyframes mymove {
+  0% {
+    scale: 0;
+  }
+
+  60% {
+    scale: 1.2;
+  }
+
+  100% {
+    scale: 1;
+  }
+}
+
+header .fixed ul.modal {
+  animation: mymove 0.77s 1;
+  width: 75%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 2rem;
+  border-radius: 1rem;
+  padding: 1rem 2rem;
+  background-color: var(--sacndary);
+}
+.light header .fixed ul.modal {
+  background-color: white;
+  color: black;
+}
+header .fixed{
+  transition: 0.3s;
+
+}
+
+header .fixed ul.modal li {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.77rem;
+  padding-top: 0.5rem;
+}
+
+header .fixed ul.modal li:first-child {
+  text-align: right;
+  border: none;
+  padding-bottom: 0;
+  padding-top: 0.2rem;
+  margin-bottom: -1rem;
+  cursor: pointer;
+}
+
+header .fixed ul.modal li:last-child {
+  border: none;
+}
+
+header .fixed ul.modal li a {
+  font-size: 1rem;
+}
+
+

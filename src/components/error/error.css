@@ -1,0 +1,124 @@
+.error-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top left, #1a1a2e, #0f0f1a 70%);
+  color: #fff;
+  padding: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* خلفية متحركة دوائر شفافة */
+.error-page::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(155,141,245,0.2) 0%, transparent 70%);
+  top: -100px;
+  left: -100px;
+  animation: float 8s infinite alternate ease-in-out;
+}
+
+.error-page::after {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(0,180,255,0.15) 0%, transparent 70%);
+  bottom: -100px;
+  right: -100px;
+  animation: float 10s infinite alternate-reverse ease-in-out;
+}
+
+.error-box {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 50px;
+  border-radius: 25px;
+  box-shadow: 0 0 40px rgba(155, 141, 245, 0.3);
+  text-align: center;
+  max-width: 650px;
+  width: 100%;
+  backdrop-filter: blur(15px);
+  animation: fadeIn 1.8s ease;
+}
+
+.error-animation {
+  width: 230px;
+  margin: 0 auto 20px;
+}
+
+.error-title {
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+  color: #9b8df5;
+  text-shadow: 0 0 10px rgba(155,141,245,0.7);
+}
+@media(max-width:700px) {
+  .error-title {
+    font-size: 2rem;
+  }
+}
+@media(max-width:600px) {
+  .error-title {
+    font-size: 1.5rem;
+  }
+}
+
+.error-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  opacity: 0.85;
+  line-height: 1.7;
+}
+
+.error-btn {
+  display: inline-block;
+  padding: 14px 35px;
+  background: linear-gradient(135deg, #9b8df5, #00b4ff);
+  color: #fff;
+  border-radius: 35px;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  box-shadow: 0 0 15px rgba(155,141,245,0.5);
+}
+@media(max-width:500px) {
+  .error-title {
+    font-size: 1rem;
+  }
+  .error-btn {
+     padding: 10px 25px;
+  }
+}
+
+.error-btn:hover {
+  background: linear-gradient(135deg, #7d6be8, #0090cc);
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 0 20px rgba(155,141,245,0.8);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0px) translateX(0px);
+  }
+  to {
+    transform: translateY(40px) translateX(40px);
+  }
+}
