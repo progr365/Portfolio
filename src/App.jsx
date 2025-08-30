@@ -19,6 +19,7 @@ import Todolist from "./components/11-more/11-more";
 import Sass from "./components/5-more/5-more";
 import Bootstrap from "./components/6-more/6-more";
 import PortfolioPage from "./components/0-more/0-more";
+import Skills from "./components/skills/skill";
 
 
 // Layout للصفحات العادية
@@ -54,6 +55,8 @@ function App() {
               <Hero />
               <div className="divider" />
               <Main />
+              <div className="divider" />
+              <Skills/>
               <div className="divider" />
               <Contact />
               <div className="divider" />

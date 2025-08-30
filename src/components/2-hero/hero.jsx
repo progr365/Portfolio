@@ -13,11 +13,8 @@ const Hero = () => {
         </div>
         <h1 className="title">Front End Developer </h1>
         <p className="subtitle">
-          I am Khaled, a website developer with plans to become full stack
-          developer whatever I want. I will also work on myself, develop myself,
-          and make people benefit from me. Have a nice time on the site. Bye.
-        </p>
-
+        Hi! I’m Khaled Ahmed, a Frontend Developer skilled in HTML, CSS, JavaScript, React, and SASS. I build modern, responsive web applications that focus on performance and user experience. I love learning new technologies and creating interactive and visually appealing websites.
+          </p>
         <div className="icons flex">
           {/* هنا بدل a خليتها Link توديك للـ error */}
           <Link to="/error" className="icon icon-twitter"></Link>

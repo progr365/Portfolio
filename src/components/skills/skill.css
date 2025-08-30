@@ -1,0 +1,70 @@
+.skills-section {
+  padding: 60px 20px;
+  color: #fff;
+  text-align: center;
+}
+
+.skills-title {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  font-weight: bold;
+  color: var(--title);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.skill-card {
+  background: #2b2426;
+  border-radius: 15px;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+.light .skill-card  {
+    background-color: rgb(255, 255, 255);
+}
+.skill-card:hover {
+  transform: scale(1.08);
+}
+
+.icon-skill {
+  font-size: 6rem;
+  margin-bottom: 10px;
+}
+
+/* .progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #334155;
+  border-radius: 5px;
+  margin-top: 8px;
+  overflow: hidden;
+} */
+
+/* .progress {
+  height: 8px;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #38bdf8, #3b82f6);
+  transition: width 0.5s ease;
+} */
+
+/* .level {
+  display: block;
+  margin-top: 5px;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+} */
+
+/* 🎨 ألوان الأيقونات */
+.html { color: #f97316; }
+.css { color: #2563eb; }
+.js { color: #eab308; }
+.react { color: #38bdf8; }
+.sass { color: #ec4899; }
+.bootstrap { color: #8b5cf6; }
+.tailwind { color: #06b6d4; }
+.git { color: #ef4444; }
+.firebase { color: #facc15; }

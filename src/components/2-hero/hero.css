@@ -80,3 +80,9 @@ color: rgb(248, 237, 223);
   width: 100%;
   translate: 100px 55px;
 } 
+
+@media (max-width:1280px) {
+  .animation {
+    display: none;
+  }
+}

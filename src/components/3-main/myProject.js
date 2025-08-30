@@ -6,7 +6,7 @@ export const myProjects = [
     imgPath: "./react.jpg",
     desc: "This is a polished, React-built personal portfolio featuring a responsive layout, key sections like About, Skills, Projects, and Contact, all designed to showcase professional identity in a sleek, modern style.",
     herf:"https://react-protfolio-4f642.web.app",
-    github:"",
+    github:"https://github.com/progr365/Portfolio",
     more:"0-more"
   },
   {
